@@ -21,6 +21,11 @@ export default function JovexaNetworkPrivacy() {
           <a href="mailto:admin@jovexalabs.com">admin@jovexalabs.com</a>.
         </p>
 
+        <p>
+          If your build provides read-only previews without account access, read the{' '}
+          <a href="/apps/jovexa-network/alpha-privacy/">Android preview privacy policy</a>.
+        </p>
+
         <h2>What the app does</h2>
         <p>
           Jovexa Network provides account-based, server-timed 24-hour participation sessions.
