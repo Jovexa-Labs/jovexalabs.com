@@ -21,3 +21,5 @@ Installing this update does not delete a previous online account or its server r
 ## Contact
 
 Send privacy questions to [admin@jovexalabs.com](mailto:admin@jovexalabs.com). Emailing support shares your address and message with the support mailbox. Never send a recovery phrase, PIN, wallet key or identity document.
+
+For the earlier internal test, see the [alpha privacy notice](https://jovexalabs.com/apps/jovexa-network/alpha-privacy/) and the [Jovexa Network privacy notice](https://jovexalabs.com/apps/jovexa-network/privacy). The earlier online release included Google Mobile Ads. Its permissions and online services differ from the offline simulator described above.
