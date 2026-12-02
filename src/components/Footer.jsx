@@ -24,6 +24,7 @@ const COLUMNS = [
     heading: 'Products',
     links: [
       { to: '/products', label: 'All Products' },
+      { href: '/network/', label: 'Jovexa Network Demo' },
       { to: '/products/dash-rush', label: 'Dash Rush' },
     ],
   },
